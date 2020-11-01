@@ -1,3 +1,4 @@
+![image](https://github.com/moevm/nosql2h20-road-mongo/blob/dev/UseCase/layout.png)
 #### Описание сценариев использования
 
 1. Сценарий использовани "Создать план"
