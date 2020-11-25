@@ -131,10 +131,20 @@ INSERT INTO plan
 VALUES (name)
 ```
 
-Добавление к плану участка дороги:
+Получение списка улиц, на которых проводятся ремонтные работы:
+```
+SELECT point.street
+FROM `point` point
+INNER JOIN (
+    SELECT distinct rsp.point_id
+    FROM `plan_section` plan_section
+    INNER JOIN `road_section_poin` rsp
+    ON plan_section.section_id = rsp.section_id
+) T
+ON point.id = T.point_id
 ```
 
-```
+
 
 # Сравнение моделей
 * NoSQL модель данных занимает меньше данных по объему
